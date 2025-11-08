@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First HTML Page created by iRainy</title>
+
+    </style>
+    <!--以上是CSS样式用于设置页面背景颜色-->
+</head>
+
+<body>
+    <h1>WHAT IS HTML?</h1>
+    <p>
+        <em>啥是HTML啊??????</em>
+    </p>
+    <hr><!-- 水平分隔线 (这是一个注释，用于分隔标题和段落) -->
+    <h2>**HTML （超文本标记语言）**是一种用于创建网页的标准标记语言.</h2>
+    <p>它是万维网编程的基础，
+        通常与CSS和JavaScript一起使用，
+        以设计网页和网页应用程序的用户界面。HTML通过标记标签来描述网页的结构，
+        浏览器可以读取HTML文件并将其渲染为可视化网页。</p>
+
+    <h2>现在我插入一个视频试试......</h2>
+    <video width="640" height="360" controls autoplay loop muted
+        poster="Media/WallpaperEngineLockOverride_randomCVDBBD.jpg"><!--添加muted属性以允许自动播放，现代浏览器通常要求静音才能自动播放-->
+        <!-- 使用相对路径引用Media文件夹中的视频 -->
+        <!--在h5中，视频文件的路径必须是相对路径，不能是绝对路径-->
+        <!--在h5中，如果属性的键和值是相同的，则可以省略值-->
+        <source src="Media/NationalDayWitness.mp4" type="video/mp4">
+
+    </video>
+    <p>
+        <em>太好了，成功了TNT</em>
+    </p>
+
+    <h2>现在我插入一个音频试试......</h2>
+    <audio controls autoplay loop><!--添加muted属性以允许自动播放，现代浏览器通常要求静音才能自动播放-->
+        <!-- 使用相对路径引用Media文件夹中的音频 -->
+        <!--在h5中，音频文件的路径必须是相对路径，不能是绝对路径-->
+        <!--在h5中，如果属性的键和值是相同的，则可以省略值-->
+        <source src="Media/NationalDayWitness - BackgroundMS.mp3" type="audio/mp3">
+    </audio>
+    <p>
+        <em>太好了，成功了TNT</em>
+    </p>
+    <a href="https://www.deepseek.com/" target="_blank">点击这里访问DeepSeek</a>
+
+</body>
+
+</html>
