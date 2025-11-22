@@ -1,0 +1,38 @@
+body{
+    display: flex;
+    flex-direction: column; /* 垂直 */
+    align-items: center; /* 交叉轴水平居中 */
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.box{
+    width: 500px;
+    padding: 10px;
+    
+}
+.box >a{
+    text-decoration: none;/*去掉下划线*/
+    color: inherit;
+}
+p{
+    color: red;
+    margin: 8px 0;
+}
+
+/* 兄弟选择器:鼠标悬停变黄且文字变小 */
+.box+div{
+    padding: 8px;
+    transition: background-color 0.2s ease,;
+    transition: transform 0.2s ease;
+    transition:  font-size 0.2s ease;
+}
+.box+div:hover{
+    background-color: yellow;
+    transform: scale(0.98);
+    font-size: 0.9em;
+}
+
+[title="1"] { font-size: 20px; }
+[title="2"] { font-size: 30px; }
+[title="3"] { font-size: 40px; }
