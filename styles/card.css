@@ -1,0 +1,126 @@
+.container1, .container2 {
+    width: 100%;
+    height: 36%;
+    display: flex;
+    flex-direction:column;
+    position: relative;
+    margin: 5px;
+}
+.songsGround1, .songsGround2{
+    width:880px;
+    height:400px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 20px;
+    transition: 0.5s;
+    margin: 0 auto;
+
+}
+.songsCover{
+    background-color: rgb(255, 255, 255);
+    border-radius: 5%;
+    transition: 0.5s;
+}
+.songsCover img{
+    
+    border-radius: 5%;
+}
+/*将左右按钮放到封面两侧*/
+.container1 .button1, .container2 .button2{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: whitesmoke;
+    height: 100%;
+    z-index: 10;
+}
+.container1 > .button1:first-of-type, .container2 > .button2:first-of-type{
+    left: 8px;
+}
+.container1 > .button1:last-of-type, .container2 > .button2:last-of-type{
+    right: 8px;
+}
+.container1 .button1 button, .container2 .button2 button{
+    background: transparent;
+    border: none;
+    color: #bcbcbc;
+    font-size: 22px;
+    cursor: pointer;
+}
+.cardInfo{
+    padding:12px;
+    box-sizing: border-box;
+}
+.cardTitle{
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    margin: 2% 2%; 
+    
+}
+.cardContent{
+    font-size: 14px;
+    color: #666;
+    margin: 2% 2%;
+}
+.indicator1, .indicator2{
+    right:50%;
+    
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+   
+}
+.indicator1 span, .indicator2 span{
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgba(22, 9, 9, 0.5);
+    margin: 0 5px;
+}
+.indicator1 span.active, .indicator2 span.active{
+    background-color: rgba(0, 0, 0, 0.9);
+    border-color: #333;
+}
+.player{
+    display: flex;
+    align-items: center;
+    
+    padding: 10px;
+   
+}
+.playerControls{
+    width:1100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px;
+    
+    }
+#prev{
+    transform: translateX(400px);
+    border: none;
+    background-color: white;
+}
+#myAudio{
+    width: 400px;
+    transform: translateX(400px);
+}
+#cover{
+    border-radius: 50%;
+}
+#currentSongName{
+    font-size: 16px;
+    font-weight: bold;
+    margin-left: 10px;
+}
